@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.base44.cosmic_compass_copy_d75225f6.twa",
+      "sha256_cert_fingerprints":
+        ["13:B2:17:F8:ED:4B:D3:BA:54:0D:50:CB:53:47:AE:EF:60:CC:48:69:47:6D:74:1B:6E:C8:2A:DB:86:15:6C:1C"]
+    }
+  }
+]
